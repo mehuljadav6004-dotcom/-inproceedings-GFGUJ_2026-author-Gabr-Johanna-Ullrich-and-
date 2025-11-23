@@ -1,0 +1,2 @@
+# -inproceedings-GFGUJ_2026-author-Gabr-Johanna-Ullrich-and-
+@inproceedings{GFGUJ_2026,   author       = {Gabriel K. Gegenhuber and                   Philipp {\'E}. Frenzel and                   Maximilian G{\"u}nther and                   Johanna Ullrich and                   Aljosha Judmayer},   title        = {{Hey there! You are using WhatsApp: Enumerating Th    = {2025-11-18T15:00:00+01:00}, }
